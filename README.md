@@ -1,17 +1,32 @@
-- # 💫 About Me:
-👋 About Me<br>🔭 What I’m working on:<br>Building full-stack apps with React, Next.js, Node.js & GraphQL.<br>Also exploring Golang, Cloud Computing, SDN & research topics.<br><br>🌱 Currently learning:<br>Improving DSA and mastering software design patterns.<br>Learning Web3, C++, and smart contracts on the side.<br><br>📚 I'm a lifelong learner:<br>Actively learning in public and sharing my tech journey.<br>
+### Hi, I'm Harsh Singh — DevOps & Linux Infrastructure Engineer
 
+Linux Systems & DevOps Engineer managing **800+ production virtual machines** and **40+ backup servers** across KVM, VMware, AWS, and GCP. Focused on reliable cloud infrastructure, Infrastructure as Code (IaC), container orchestration, and Python/Bash automation.
 
-## 🌐 Socials:
-[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:harshs9326@gmail.com) 
-
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white) ![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-000?style=for-the-badge&logo=apachekafka) ![Apache Hadoop](https://img.shields.io/badge/Apache%20Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![AmazonDynamoDB](https://img.shields.io/badge/Amazon%20DynamoDB-4053D6?style=for-the-badge&logo=Amazon%20DynamoDB&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Neo4J](https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Adobe Fonts](https://img.shields.io/badge/Adobe%20Fonts-000B1D.svg?style=for-the-badge&logo=Adobe%20Fonts&logoColor=white) ![Adobe Lightroom Classic](https://img.shields.io/badge/Adobe%20Lightroom%20Classic-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom%20Classic&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Harsh-Singh-9326&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Harsh-Singh-9326&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Harsh-Singh-9326&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+- **Production Scale**: Linux administration, on-call incident response, storage/network troubleshooting, and Root Cause Analysis (RCA) across 800+ VMs.
+- **Automation & Tooling**: Built custom KVM virtualization management APIs with noVNC console access, automated backup/DR workflows (200+ endpoints), and autonomous CI/CD pipelines.
+- **Links**: [LinkedIn](https://www.linkedin.com/in/harsh-singh-11947b2ab/) · [Portfolio](https://harshsingh9326.lovable.app/) · [Email](mailto:harshs9326@gmail.com)
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Harsh-Singh-9326&icon=0&color=0)](https://visitcount.itsvg.in)
 
+### Core Infrastructure & Engineering Stack
+
+- **Cloud & Virtualization**: AWS (EC2, VPC, IAM, CloudFormation), GCP (GKE), Azure, KVM, VMware vCenter/ESXi, OpenStack
+- **Containers, IaC & CI/CD**: Docker, Kubernetes, Terraform, Ansible, Jenkins, GitHub Actions, GitLab CI/CD, GitOps
+- **OS, Networking & Observability**: Linux (Ubuntu/RHEL, ext4/filesystems, NIC bonding), Nginx, WireGuard, BGP, Prometheus, Grafana, ELK Stack, Datadog
+- **Backend & Databases**: Python, FastAPI, Go, Bash, Node.js, PostgreSQL, MySQL, REST APIs
+
+---
+
+### Featured Projects
+
+- **[job-assistant](https://github.com/Harsh-singh-9326/job-assistant)** — Autonomous Job Discovery, 5-Stage Verification Engine, ATS Resume Tailoring (PDF/DOCX), Playwright/VNC Auto-Applier, and Telegram Bot (`FastAPI`, `Next.js`, `Playwright`, `SQLAlchemy`).
+- **[opendesk](https://github.com/Harsh-singh-9326/opendesk)** — Remote Desktop & Systems Control Platform with CI/CD workflows, automated tests, and native Windows support (`C`, `TypeScript`, `GitHub Actions`).
+- **[AegisVault](https://github.com/Harsh-singh-9326/AegisVault)** — Security & Secret Management Platform with deployment automation and unit tests (`TypeScript`).
+- **[Stream-CV](https://github.com/Harsh-singh-9326/Stream-CV)** — Live ATS-friendly resume builder with one-click PDF export (`TypeScript`, `Next.js`).
+
+---
+
+### GitHub Activity
+
+![Harsh's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Harsh-singh-9326&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Harsh-singh-9326&theme=tokyonight&hide_border=true&layout=compact)
