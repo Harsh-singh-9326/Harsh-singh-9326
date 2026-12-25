@@ -20,7 +20,7 @@ My infrastructure experience includes Linux and Windows administration, KVM, VMw
 
 | Project | What it does |
 | --- | --- |
-| **[OpenDesk](https://github.com/Harsh-singh-9326/opendesk)** | Remote desktop and systems management platform for Windows. |
+| **[OpenDesk](https://github.com/Harsh-singh-9326/opendesk)** · [Live](https://opendeskapp.in/) | Remote desktop and systems management platform for Windows. |
 | **[ClipCLI](https://github.com/Harsh-singh-9326/ClipCli)** · [Live](https://clipcli.pages.dev/) | Give terminal AI agents visual context through temporary screenshot links. |
 | **[Job Assistant](https://github.com/Harsh-singh-9326/job-assistant)** | Job discovery, listing verification, resume tailoring and application workflows. |
 | **[AegisVault](https://github.com/Harsh-singh-9326/AegisVault)** | Security and secret management project. |
