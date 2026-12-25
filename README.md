@@ -23,7 +23,7 @@ My infrastructure experience includes Linux and Windows administration, KVM, VMw
 | **[OpenDesk](https://github.com/Harsh-singh-9326/opendesk)** · [Live](https://opendeskapp.in/) | Remote desktop and systems management platform for Windows. |
 | **[ClipCLI](https://github.com/Harsh-singh-9326/ClipCli)** · [Live](https://clipcli.pages.dev/) | Give terminal AI agents visual context through temporary screenshot links. |
 | **[Job Assistant](https://github.com/Harsh-singh-9326/job-assistant)** | Job discovery, listing verification, resume tailoring and application workflows. |
-| **[AegisVault](https://github.com/Harsh-singh-9326/AegisVault)** | Security and secret management project. |
+| **[SlideScribe AI](https://github.com/Harsh-singh-9326/slide-scribe-ai-47)** · [Live](https://slide-scribe-ai-47.vercel.app/) | AI-powered presentation generator that turns content into professional slides. |
 | **[CountryQuest](https://github.com/Harsh-singh-9326/CountryQuest)** · [Live](https://countryquest.pages.dev/) | Real-time geography duels with interactive maps and multiple game modes. |
 | **[Stream-CV](https://github.com/Harsh-singh-9326/Stream-CV)** | ATS-friendly resume builder with PDF export. |
 
